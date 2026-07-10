@@ -1,0 +1,35 @@
+
+{
+	"seed": 42,
+	"ranges": {
+		"7": { "base": 3200, "variance": 300 },
+		"30": { "base": 3200, "variance": 300 },
+		"90": { "base": 3000, "variance": 350 }
+	},
+	"returning": {
+		"7": { "base": 1400, "variance": 150 },
+		"30": { "base": 1400, "variance": 150 },
+		"90": { "base": 1300, "variance": 180 }
+	},
+	"channels": [
+		{ "name": "Organic search", "value": 42, "color": "var(--a1)" },
+		{ "name": "Direct", "value": 24, "color": "var(--a2)" },
+		{ "name": "Social", "value": 18, "color": "var(--a3)" },
+		{ "name": "Referral", "value": 16, "color": "var(--a4)" }
+	],
+	"products": [
+		{ "name": "Field Jacket", "units": 214 },
+		{ "name": "Wool Sweater", "units": 356 },
+		{ "name": "Leather Boots", "units": 178 },
+		{ "name": "Canvas Tote", "units": 421 },
+		{ "name": "Merino Beanie", "units": 502 },
+		{ "name": "Selvedge Denim", "units": 265 }
+	],
+	"pages": [
+		{ "page": "/home", "views": "18,204", "time": "2m 14s", "bounce": "38%" },
+		{ "page": "/shop/jackets", "views": "9,842", "time": "3m 02s", "bounce": "29%" },
+		{ "page": "/shop/boots", "views": "7,110", "time": "2m 46s", "bounce": "33%" },
+		{ "page": "/about", "views": "4,532", "time": "1m 18s", "bounce": "52%" },
+		{ "page": "/blog/care-guide", "views": "3,987", "time": "4m 05s", "bounce": "22%" }
+	]
+}
